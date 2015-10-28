@@ -1,6 +1,3 @@
-Gladstone.org CMS (Drupal 7)
-==========================================
-
 ### Requirements: ###
 
 Dependency | Version
